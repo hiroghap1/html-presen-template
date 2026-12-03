@@ -77,12 +77,11 @@
 <text x="14" y="540.0" font-size="20" font-weight="bold" fill="#fff">After Effects：コンポジション「タイトル」（3秒。Premiere で 7秒の位置に置く）</text>
 <rect x="0" y="555" width="328" height="40" rx="6" fill="#f5f5f7"/>
 <text x="12" y="572.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑨ 通学路ストップ！</text>
-<text x="12" y="594.0" font-size="16" fill="#444">スケール 0→110→100%</text>
+<text x="12" y="594.0" font-size="16" fill="#444">アニメーター：開始 0→100%</text>
 <rect x="970" y="563" width="270" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
-<path d="M960.0 565.0 L980.0 565.0 L970.0 575.0 L980.0 585.0 L960.0 585.0 L970.0 575.0 Z" fill="#E8833A"/>
-<path d="M990.0 565.0 L1010.0 565.0 L1000.0 575.0 L1010.0 585.0 L990.0 585.0 L1000.0 575.0 Z" fill="#E8833A"/>
-<path d="M1020.0 565.0 L1040.0 565.0 L1030.0 575.0 L1040.0 585.0 L1020.0 585.0 L1030.0 575.0 Z" fill="#E8833A"/>
-<line x1="983.0" y1="575.0" x2="1017.0" y2="575.0" stroke="#E8833A" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M970.0 565.0 L980.0 575.0 L970.0 585.0 L960.0 575.0 Z" fill="#1B2A4A"/>
+<path d="M1030.0 565.0 L1040.0 575.0 L1030.0 585.0 L1020.0 575.0 Z" fill="#1B2A4A"/>
+<line x1="983.0" y1="575.0" x2="1017.0" y2="575.0" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="6 5"/>
 <line x1="925.0" y1="382" x2="925.0" y2="462" stroke="#D7262E" stroke-width="3"/>
 <text x="935.0" y="428" font-size="18" fill="#D7262E">⑧ 6:15 で消す</text>
 <path d="M14 621 L23 630 L14 639 L5 630 Z" fill="#1B2A4A"/><text x="32" y="636" font-size="17" fill="#444">キーフレーム</text>
