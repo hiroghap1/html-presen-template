@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="658" viewBox="0 0 1280 658" font-family="'Hiragino Sans','Yu Gothic','Meiryo',sans-serif">
+<rect width="1280" height="658" fill="#fff"/>
+<line x1="340" y1="60" x2="340" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="340" y="52" font-size="20" text-anchor="middle" fill="#555">0秒</text>
+<line x1="430" y1="60" x2="430" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="430" y="52" font-size="20" text-anchor="middle" fill="#555">1秒</text>
+<line x1="520" y1="60" x2="520" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="520" y="52" font-size="20" text-anchor="middle" fill="#555">2秒</text>
+<line x1="610" y1="60" x2="610" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="610" y="52" font-size="20" text-anchor="middle" fill="#555">3秒</text>
+<line x1="700" y1="60" x2="700" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="700" y="52" font-size="20" text-anchor="middle" fill="#555">4秒</text>
+<line x1="790" y1="60" x2="790" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="790" y="52" font-size="20" text-anchor="middle" fill="#555">5秒</text>
+<line x1="880" y1="60" x2="880" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="880" y="52" font-size="20" text-anchor="middle" fill="#555">6秒</text>
+<line x1="970" y1="60" x2="970" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="970" y="52" font-size="20" text-anchor="middle" fill="#555">7秒</text>
+<line x1="1060" y1="60" x2="1060" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="1060" y="52" font-size="20" text-anchor="middle" fill="#555">8秒</text>
+<line x1="1150" y1="60" x2="1150" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="1150" y="52" font-size="20" text-anchor="middle" fill="#555">9秒</text>
+<line x1="1240" y1="60" x2="1240" y2="598" stroke="#e6e6e6" stroke-width="2"/>
+<text x="1240" y="52" font-size="20" text-anchor="middle" fill="#555">10秒</text>
+<rect x="0" y="74" width="1260" height="30" rx="6" fill="#2F6DB5"/>
+<text x="14" y="96.0" font-size="20" font-weight="bold" fill="#fff">Premiere：シーケンス pv_10</text>
+<rect x="0" y="111" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="128.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑩ V3　タイトル</text>
+<text x="12" y="150.0" font-size="16" fill="#444">After Effects から読み込み</text>
+<rect x="970" y="119" width="270" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<text x="982" y="137.0" font-size="16" fill="#5A4BB5">「タイトル」</text>
+<rect x="0" y="157" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="174.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑤ V2　台詞の場面</text>
+<text x="12" y="196.0" font-size="16" fill="#444">After Effects から読み込み</text>
+<rect x="340" y="165" width="900" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<text x="352" y="183.0" font-size="16" fill="#5A4BB5">コンポジション「台詞の場面」（下のレイヤーが全部入っています）</text>
+<rect x="0" y="203" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="220.0" font-size="19" font-weight="bold" fill="#1B2A4A">② V1　haikei_kousaten.png</text>
+<text x="12" y="242.0" font-size="16" fill="#444">スケール 100→110%</text>
+<rect x="340" y="211" width="900" height="24" rx="5" fill="#dce8f6" stroke="#2F6DB5" stroke-width="1.5"/>
+<path d="M340.0 213.0 L350.0 223.0 L340.0 233.0 L330.0 223.0 Z" fill="#1B2A4A"/>
+<path d="M1237.0 213.0 L1247.0 223.0 L1237.0 233.0 L1227.0 223.0 Z" fill="#1B2A4A"/>
+<line x1="353.0" y1="223.0" x2="1224.0" y2="223.0" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="0" y="249" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="266.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑪ A1　419_BPM78.mp3</text>
+<text x="12" y="288.0" font-size="16" fill="#444">10秒で切り、最後の1秒を小さく</text>
+<rect x="340" y="257" width="900" height="24" rx="5" fill="#dcefdf" stroke="#3F7A4C" stroke-width="1.5"/>
+<text x="352" y="275.0" font-size="16" fill="#3F7A4C">BGM</text>
+<path d="M1150 257 L1240 281 L1150 281 Z" fill="#3F7A4C" opacity="0.35"/>
+<rect x="0" y="295" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="312.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑪ A2　se_pon.wav</text>
+<text x="12" y="334.0" font-size="16" fill="#444">効果音を7秒に置く</text>
+<rect x="970" y="303" width="31.499999999999968" height="24" rx="5" fill="#dcefdf" stroke="#3F7A4C" stroke-width="1.5"/>
+<rect x="0" y="342" width="1260" height="30" rx="6" fill="#5A4BB5"/>
+<text x="14" y="364.0" font-size="20" font-weight="bold" fill="#fff">After Effects：コンポジション「台詞の場面」（10秒）</text>
+<rect x="0" y="379" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="396.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑦ 台詞</text>
+<text x="12" y="418.0" font-size="16" fill="#444">タイプライター</text>
+<rect x="340" y="387" width="585.0" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<path d="M550.0 389.0 L560.0 399.0 L550.0 409.0 L540.0 399.0 Z" fill="#1B2A4A"/>
+<path d="M730.0 389.0 L740.0 399.0 L730.0 409.0 L720.0 399.0 Z" fill="#1B2A4A"/>
+<line x1="563.0" y1="399.0" x2="717.0" y2="399.0" stroke="#1B2A4A" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="0" y="425" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="442.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑥ 台詞の枠</text>
+<text x="12" y="464.0" font-size="16" fill="#444">不透明度 0→80%</text>
+<rect x="340" y="433" width="585.0" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<path d="M520.0 435.0 L530.0 445.0 L520.0 455.0 L510.0 445.0 Z" fill="#1B2A4A"/>
+<path d="M550.0 435.0 L560.0 445.0 L550.0 455.0 L540.0 445.0 Z" fill="#1B2A4A"/>
+<rect x="0" y="471" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="488.0" font-size="19" font-weight="bold" fill="#1B2A4A">④ rin_normal.png</text>
+<text x="12" y="510.0" font-size="16" fill="#444">位置 2400→1400</text>
+<rect x="340" y="479" width="900" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<path d="M330.0 481.0 L350.0 481.0 L340.0 491.0 L350.0 501.0 L330.0 501.0 L340.0 491.0 Z" fill="#E8833A"/>
+<path d="M420.0 481.0 L440.0 481.0 L430.0 491.0 L440.0 501.0 L420.0 501.0 L430.0 491.0 Z" fill="#E8833A"/>
+<line x1="353.0" y1="491.0" x2="417.0" y2="491.0" stroke="#E8833A" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="0" y="518" width="1260" height="30" rx="6" fill="#5A4BB5"/>
+<text x="14" y="540.0" font-size="20" font-weight="bold" fill="#fff">After Effects：コンポジション「タイトル」（3秒。Premiere で 7秒の位置に置く）</text>
+<rect x="0" y="555" width="328" height="40" rx="6" fill="#f5f5f7"/>
+<text x="12" y="572.0" font-size="19" font-weight="bold" fill="#1B2A4A">⑨ 通学路ストップ！</text>
+<text x="12" y="594.0" font-size="16" fill="#444">スケール 0→110→100%</text>
+<rect x="970" y="563" width="270" height="24" rx="5" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<path d="M960.0 565.0 L980.0 565.0 L970.0 575.0 L980.0 585.0 L960.0 585.0 L970.0 575.0 Z" fill="#E8833A"/>
+<path d="M990.0 565.0 L1010.0 565.0 L1000.0 575.0 L1010.0 585.0 L990.0 585.0 L1000.0 575.0 Z" fill="#E8833A"/>
+<path d="M1020.0 565.0 L1040.0 565.0 L1030.0 575.0 L1040.0 585.0 L1020.0 585.0 L1030.0 575.0 Z" fill="#E8833A"/>
+<line x1="983.0" y1="575.0" x2="1017.0" y2="575.0" stroke="#E8833A" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="925.0" y1="382" x2="925.0" y2="462" stroke="#D7262E" stroke-width="3"/>
+<text x="935.0" y="428" font-size="18" fill="#D7262E">⑧ 6:15 で消す</text>
+<path d="M14 621 L23 630 L14 639 L5 630 Z" fill="#1B2A4A"/><text x="32" y="636" font-size="17" fill="#444">キーフレーム</text>
+<path d="M151 621 L169 621 L160 630 L169 639 L151 639 L160 630 Z" fill="#E8833A"/><text x="178" y="636" font-size="17" fill="#444">イージーイーズ（F9）</text>
+<rect x="400" y="619" width="34" height="20" rx="4" fill="#dce8f6" stroke="#2F6DB5" stroke-width="1.5"/>
+<text x="442" y="636" font-size="17" fill="#444">Premiere で作る</text>
+<rect x="630" y="619" width="34" height="20" rx="4" fill="#e6e2fa" stroke="#5A4BB5" stroke-width="1.5"/>
+<text x="672" y="636" font-size="17" fill="#444">After Effects で作る</text>
+<rect x="860" y="619" width="34" height="20" rx="4" fill="#dcefdf" stroke="#3F7A4C" stroke-width="1.5"/>
+<text x="902" y="636" font-size="17" fill="#444">音（Premiere）</text>
+<text x="12" y="20" font-size="17" fill="#444">上のトラック・レイヤーほど手前に見えます。時間は Premiere のシーケンスの時間です</text>
+</svg>

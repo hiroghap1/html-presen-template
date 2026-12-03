@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Hiragino Sans','Yu Gothic','Meiryo',sans-serif">
+<rect width="1200" height="640" fill="#fff"/>
+<rect x="0" y="0" width="1200" height="640" rx="10" fill="#2b2b2b"/>
+<text x="18" y="30" font-size="18" fill="#ddd">ファイル　編集　コンポジション　レイヤー　エフェクト　アニメーション　ビュー　ウィンドウ　ヘルプ</text>
+<rect x="10" y="44" width="1180" height="40" rx="4" fill="#444"/>
+<text x="24" y="71" font-size="19" fill="#fff">ツールバー：選択ツール・長方形ツール・横書き文字ツール、塗り・線 など</text>
+<rect x="10" y="94" width="270" height="300" rx="6" fill="#3a3a3a" stroke="#555" stroke-width="2"/>
+<text x="145.0" y="234.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">プロジェクト</text>
+<text x="145.0" y="268.0" font-size="18" fill="#ccc" text-anchor="middle">読み込んだ素材と</text>
+<text x="145.0" y="292.0" font-size="18" fill="#ccc" text-anchor="middle">コンポジションの一覧</text>
+<text x="145.0" y="316.0" font-size="18" fill="#ccc" text-anchor="middle">（エフェクトコントロールも</text>
+<text x="145.0" y="340.0" font-size="18" fill="#ccc" text-anchor="middle">ここに並びます）</text>
+<rect x="290" y="94" width="620" height="300" rx="6" fill="#3a3a3a" stroke="#E8833A" stroke-width="4"/>
+<text x="600.0" y="234.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">コンポジション</text>
+<text x="600.0" y="268.0" font-size="18" fill="#ccc" text-anchor="middle">今の時間の画面</text>
+<text x="600.0" y="292.0" font-size="18" fill="#ccc" text-anchor="middle">ここで位置や大きさを見ます</text>
+<rect x="920" y="94" width="270" height="300" rx="6" fill="#3a3a3a" stroke="#555" stroke-width="2"/>
+<text x="1055.0" y="234.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">右の列</text>
+<text x="1055.0" y="268.0" font-size="18" fill="#ccc" text-anchor="middle">エフェクト＆プリセット</text>
+<text x="1055.0" y="292.0" font-size="18" fill="#ccc" text-anchor="middle">文字・整列・プレビュー など</text>
+<text x="1055.0" y="316.0" font-size="18" fill="#ccc" text-anchor="middle">（ウィンドウ メニューから</text>
+<text x="1055.0" y="340.0" font-size="18" fill="#ccc" text-anchor="middle">出せます）</text>
+<rect x="10" y="404" width="1180" height="226" rx="6" fill="#3a3a3a" stroke="#555" stroke-width="2"/>
+<text x="600.0" y="525.0" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle"></text>
+<text x="30" y="440" font-size="26" font-weight="bold" fill="#fff">タイムライン</text>
+<text x="30" y="472" font-size="18" fill="#ccc">左：レイヤーと、位置・スケールなどの値</text>
+<text x="30" y="498" font-size="18" fill="#ccc">右：時間。キーフレーム（◆）が並びます</text>
+<text x="30" y="530" font-size="20" fill="#7fc4ff">0:00:00:00 ← 今の時間。クリックして数字を打てます</text>
+<rect x="560" y="436" width="610" height="32" rx="4" fill="#556a85"/>
+<rect x="560" y="480" width="610" height="32" rx="4" fill="#556a85"/>
+<rect x="560" y="524" width="610" height="32" rx="4" fill="#556a85"/>
+<rect x="560" y="568" width="610" height="32" rx="4" fill="#556a85"/>
+<line x1="720" y1="420" x2="720" y2="620" stroke="#4aa8ff" stroke-width="3"/>
+<path d="M712 418 L728 418 L720 430 Z" fill="#4aa8ff"/>
+<text x="730" y="618" font-size="17" fill="#7fc4ff">現在の時間インジケーター</text>
+</svg>
