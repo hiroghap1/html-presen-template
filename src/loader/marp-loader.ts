@@ -1,6 +1,6 @@
 import Marp from '@marp-team/marp-core';
 import type { Deck, Slide } from '../types';
-import { countFragments, autoAssignFragments } from '../engine/fragment';
+import { countFragments } from '../engine/fragment';
 import { corsFetch } from './cors-fetch';
 import { rewriteRelativeUrls, rewriteCssUrls } from './resolve-urls';
 
@@ -35,7 +35,6 @@ export function parseMarpText(markdown: string, baseUrl?: string): Deck {
     marpitSvgs.forEach((svg, i) => {
       const section = svg.querySelector('section');
       if (!section) return;
-      autoAssignFragments(section);
       slides.push({
         html: `<div class="marpit">${svg.outerHTML}</div>`,
         notes: comments[i]?.join('\n'),
@@ -46,7 +45,6 @@ export function parseMarpText(markdown: string, baseUrl?: string): Deck {
 
   if (slides.length === 0) {
     doc.querySelectorAll('section').forEach((section, i) => {
-      autoAssignFragments(section);
       slides.push({
         html: section.outerHTML,
         notes: comments[i]?.join('\n'),

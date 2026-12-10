@@ -3,17 +3,9 @@
  *
  * Convention:
  *   - Elements with `data-fragment="N"` (N >= 1) are hidden until fragment step >= N.
- *   - For Marp decks, <li> elements are auto-assigned sequential fragment indices.
+ *   - Nothing is assigned automatically: lists (including those in Marp decks)
+ *     are shown all at once unless the deck itself sets `data-fragment`.
  */
-
-export function autoAssignFragments(slide: Element): void {
-  const items = slide.querySelectorAll('li');
-  items.forEach((li, i) => {
-    if (!li.hasAttribute('data-fragment')) {
-      li.setAttribute('data-fragment', String(i + 1));
-    }
-  });
-}
 
 export function countFragments(slide: Element): number {
   let max = 0;
