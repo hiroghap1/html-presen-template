@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560" font-family="'Hiragino Sans','Yu Gothic','Meiryo',sans-serif">
+<rect width="1500" height="560" fill="#fff"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="18" refY="10" orient="auto"><path d="M0 0 L20 10 L0 20 Z" fill="#E8833A"/></marker></defs>
+<rect x="10" y="60" width="330" height="400" rx="12" fill="#fff4ea" stroke="#E8833A" stroke-width="3"/>
+<rect x="10" y="60" width="330" height="56" rx="12" fill="#E8833A"/>
+<rect x="10" y="100" width="330" height="16" fill="#E8833A"/>
+<text x="28" y="98" font-size="25" font-weight="bold" fill="#fff">1 集める</text>
+<text x="28" y="152" font-size="19" font-weight="bold" fill="#E8833A">各担当</text>
+<text x="28" y="194" font-size="19" fill="#222" text-anchor="start">録画・画像を集める</text>
+<text x="28" y="227" font-size="19" fill="#222" text-anchor="start">声（台詞・ナレーション）を録る</text>
+<text x="28" y="260" font-size="19" fill="#222" text-anchor="start">テロップの文を確かめる</text>
+<text x="28" y="293" font-size="19" fill="#222" text-anchor="start">After Effectsの動きを作る</text>
+<text x="28" y="326" font-size="19" fill="#222" text-anchor="start">（使うチームだけ）</text>
+<rect x="390" y="60" width="340" height="400" rx="12" fill="#e0f2f2" stroke="#2A8C8C" stroke-width="3"/>
+<rect x="390" y="60" width="340" height="56" rx="12" fill="#2A8C8C"/>
+<rect x="390" y="100" width="340" height="16" fill="#2A8C8C"/>
+<text x="408" y="98" font-size="25" font-weight="bold" fill="#fff">2 チームのフォルダに入れる</text>
+<text x="408" y="152" font-size="19" font-weight="bold" fill="#2A8C8C">各担当</text>
+<text x="408" y="194" font-size="19" fill="#222" text-anchor="start">Googleドライブ</text>
+<text x="408" y="227" font-size="19" fill="#222" text-anchor="start">チーム名_素材</text>
+<text x="408" y="260" font-size="19" fill="#222" text-anchor="start">　game　録画</text>
+<text x="408" y="293" font-size="19" fill="#222" text-anchor="start">　image　画像</text>
+<text x="408" y="326" font-size="19" fill="#222" text-anchor="start">　audio　声・効果音・BGM</text>
+<text x="408" y="359" font-size="19" fill="#222" text-anchor="start">　project　プロジェクトのコピー</text>
+<text x="408" y="392" font-size="19" fill="#222" text-anchor="start">　export　書き出した動画</text>
+<rect x="780" y="60" width="340" height="400" rx="12" fill="#dce8f6" stroke="#2F6DB5" stroke-width="3"/>
+<rect x="780" y="60" width="340" height="56" rx="12" fill="#2F6DB5"/>
+<rect x="780" y="100" width="340" height="16" fill="#2F6DB5"/>
+<text x="798" y="98" font-size="25" font-weight="bold" fill="#fff">3 並べる</text>
+<text x="798" y="152" font-size="19" font-weight="bold" fill="#2F6DB5">編集担当のPC</text>
+<text x="798" y="194" font-size="19" fill="#222" text-anchor="start">pv ＞ footage にダウンロード</text>
+<text x="798" y="227" font-size="19" fill="#222" text-anchor="start">Premiereのプロジェクトは</text>
+<text x="798" y="260" font-size="19" fill="#222" text-anchor="start">このPCに1つだけ</text>
+<text x="798" y="293" font-size="19" fill="#222" text-anchor="start">構成表の秒数どおりに並べ、</text>
+<text x="798" y="326" font-size="19" fill="#222" text-anchor="start">声とテロップを入れる</text>
+<text x="798" y="359" font-size="19" fill="#222" text-anchor="start">（テロップは交代して入れてもよい）</text>
+<rect x="1170" y="60" width="320" height="400" rx="12" fill="#dcefdf" stroke="#3F7A4C" stroke-width="3"/>
+<rect x="1170" y="60" width="320" height="56" rx="12" fill="#3F7A4C"/>
+<rect x="1170" y="100" width="320" height="16" fill="#3F7A4C"/>
+<text x="1188" y="98" font-size="25" font-weight="bold" fill="#fff">4 チームで見る</text>
+<text x="1188" y="152" font-size="19" font-weight="bold" fill="#3F7A4C">チーム全員</text>
+<text x="1188" y="194" font-size="19" fill="#222" text-anchor="start">pv_v1.mp4 を書き出し、</text>
+<text x="1188" y="227" font-size="19" fill="#222" text-anchor="start">チームのフォルダの</text>
+<text x="1188" y="260" font-size="19" fill="#222" text-anchor="start">export に入れる</text>
+<text x="1188" y="293" font-size="19" fill="#222" text-anchor="start">通して見て、直すところを</text>
+<text x="1188" y="326" font-size="19" fill="#222" text-anchor="start">「構成と台本」の</text>
+<text x="1188" y="359" font-size="19" fill="#222" text-anchor="start">話し合いの記録に書く</text>
+<line x1="344" y1="260.0" x2="386" y2="260.0" stroke="#E8833A" stroke-width="5" marker-end="url(#ar)"/>
+<line x1="734" y1="260.0" x2="776" y2="260.0" stroke="#E8833A" stroke-width="5" marker-end="url(#ar)"/>
+<line x1="1124" y1="260.0" x2="1166" y2="260.0" stroke="#E8833A" stroke-width="5" marker-end="url(#ar)"/>
+<path d="M1330 460 L1330 500 L960 500 L960 466" stroke="#E8833A" stroke-width="4" fill="none" stroke-dasharray="10 7" marker-end="url(#ar)"/>
+<text x="1145" y="532" font-size="19" fill="#E8833A" text-anchor="middle">第13回：直して pv_v2 を書き出す</text>
+<text x="10" y="32" font-size="19" fill="#444">素材はチームのフォルダに集め、Premiereのプロジェクトは編集担当のPCに1つだけ置きます</text>
+</svg>
